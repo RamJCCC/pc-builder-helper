@@ -1,0 +1,64 @@
+<!-- Ramith Weerasinghe Kulatunga, December 4, 2026, WEB 110 Final Project: build steps page -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Build Steps | PC Building Helper</title>
+	<link rel="stylesheet" href="final.css">
+</head>
+
+<body id="wrapper">
+	<header>
+		<h1>PC Building Helper</h1>
+		<p class="tagline">Pick the parts, build it once, boot it the first time.</p>
+	</header>
+
+	<nav>
+		<ul>
+			<li><a href="index.html">Home</a></li>
+			<li><a href="parts.html">Pick Your Parts</a></li>
+			<li><a href="build.html" class="current">Build Steps</a></li>
+			<li><a href="help.html">Get Help</a></li>
+		</ul>
+	</nav>
+
+	<main>
+		<h2>Build Steps</h2>
+
+		<figure>
+			<img src="images/steps.png"
+				alt="Six numbered boxes showing the build order: processor, memory, M.2 drive, cooler, board into case, graphics card and cables">
+			<figcaption>The order that saves the most rework.</figcaption>
+		</figure>
+
+		<h3>Before You Start</h3>
+		<p>Set up on a table with good light, not on carpet. Static electricity can damage parts, so touch the bare metal of the case before handling anything. Keep each part in its bag until it is needed, and keep the motherboard box, as it makes a good work surface. Find the page of the motherboard manual that shows the front panel pins. It is the one diagram you will need. Sort the screws as well, because cases ship with three or four types that look alike.</p>
+
+		<h3>Putting It Together</h3>
+		<p> On the motherboard, the processor drops into the socket with the small triangle on the chip lined up with the triangle on the socket, and it needs no force. Memory goes in next, in the second and fourth slots from the processor on most boards, and each stick clicks when it is seated. The M.2 drive slides in at an angle and is held down by one screw. After the cooler is on, the board is screwed to the standoffs in the case, the power supply is mounted, and the graphics card goes into the top long slot. Cables come last: the 24-pin for the board, the 8-pin for the processor and the power cables for the graphics card.</p>
+
+		<h3>The First Boot</h3>
+		<p>Plug the monitor into the graphics card, not the motherboard. If the fans spin and the screen shows the BIOS (the setup screen of the motherboard), the hardware works. If nothing shows up, reseat the memory first, then check the 8-pin processor cable.  Most boards have four small debug lights labeled CPU, DRAM, VGA and BOOT, and the one that stays on names the problem. Once the BIOS loads, the operating system is installed from a USB drive.</p>
+	</main>
+
+	<aside>
+		<h2>If It Does Not Start</h2>
+		<ul>
+			<li>Is the switch on the back of the power supply on?</li>
+			<li>Is the monitor plugged into the graphics card?</li>
+			<li>Did both memory sticks click in? (check BIOS as well)</li>
+			<li>Is the 8-pin processor cable connected?</li>
+		</ul>
+		<a class="button" href="help.html">Still stuck? Send the details</a>
+	</aside>
+
+	<footer>
+		<p>Written by Ramith Weerasinghe Kulatunga for WEB 110.
+			<a href="mailto:rweerasi@stumail.jccc.edu">Email me</a>
+		</p>
+	</footer>
+</body>
+
+</html>

@@ -1,0 +1,195 @@
+<!-- Ramith Weerasinghe Kulatunga, December 4, 2026, WEB 110 Final Project: form page -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Get Help | PC Building Helper</title>
+	<link rel="stylesheet" href="final.css">
+	<style>
+		/* Form styles, used on this page only */
+		form {
+			margin-bottom: 1.5em;
+			padding: 1em 1.5em;
+			background-color: #f2f2f2;
+			border: 1px solid #d3d3d3;
+		}
+
+		/* Class for one label and its field */
+		.field {
+			margin-bottom: 1em;
+		}
+
+		.field label {
+			display: block;
+			font-weight: bold;
+		}
+
+		input[type="text"],
+		input[type="email"],
+		input[type="date"],
+		select,
+		textarea {
+			width: 100%;
+			padding: 0.5em;
+			font-family: Arial, Helvetica, sans-serif;
+			font-size: 1em;
+			border: 1px solid #696969;
+			border-radius: 4px;
+		}
+
+		/* Groups of radio buttons and checkboxes */
+		fieldset {
+			margin: 0 0 1em 0;
+			padding: 0.5em 1em;
+			border: 1px solid #d3d3d3;
+		}
+
+		legend {
+			font-weight: bold;
+		}
+
+		/* Class for one radio button or checkbox with its label */
+		.choice {
+			margin: 0;
+		}
+
+		input[type="submit"],
+		input[type="reset"] {
+			margin-right: 0.5em;
+			padding: 0.6em 1.5em;
+			font-size: 1em;
+			font-weight: bold;
+			color: #ffffff;
+			background-color: #1565c0;
+			border: 2px solid #1565c0;
+			border-radius: 4px;
+		}
+
+		input[type="reset"] {
+			color: #1565c0;
+			background-color: #ffffff;
+		}
+	</style>
+</head>
+
+<body id="wrapper">
+	<header>
+		<h1>PC Building Helper</h1>
+		<p class="tagline">Pick the parts, build it once, boot it the first time.</p>
+	</header>
+
+	<nav>
+		<ul>
+			<li><a href="index.html">Home</a></li>
+			<li><a href="parts.html">Pick Your Parts</a></li>
+			<li><a href="build.html">Build Steps</a></li>
+			<li><a href="help.html" class="current">Get Help</a></li>
+		</ul>
+	</nav>
+
+	<main>
+		<h2>Get Help With Your Build</h2>
+
+		<figure>
+			<img src="images/list.png" alt="Drawing of a clipboard with a parts list and three items checked off">
+			<figcaption>A parts list gets checked before anything is ordered.</figcaption>
+		</figure>
+
+		<h3>What the Form Is For</h3>
+		<p>Send in a parts list and it gets looked over before you order. The form asks for a budget, what the PC
+			is for and when you plan to build. Those three answers decide most of the parts list. A reply comes
+			by email, usually within a few days. Nothing is sold here and no account is needed, so the form is
+			for advice only.</p>
+			<p>Don't fill out the form with real data. the data goes to webdevbasics website</p>
+		<form method="post" action="https://webdevbasics.net/scripts/demo.php">
+			<p class="field">
+				<label for="fullName">Name</label>
+				<input type="text" id="fullName" name="fullName" maxlength="50" required>
+			</p>
+
+			<p class="field">
+				<label for="email">Email</label>
+				<input type="email" id="email" name="email" required>
+			</p>
+
+			<p class="field">
+				<label for="buildDate">Planned build date</label>
+				<input type="date" id="buildDate" name="buildDate">
+			</p>
+
+			<p class="field">
+				<label for="budget">Budget for the tower</label>
+				<select id="budget" name="budget">
+					<option value="under800">Under $800</option>
+					<option value="800to1200">$800 to $1,200</option>
+					<option value="1200to1800">$1,200 to $1,800</option>
+					<option value="over1800">Over $1,800</option>
+				</select>
+			</p>
+
+			<fieldset>
+				<legend>Main use</legend>
+				<p class="choice">
+					<input type="radio" id="useGaming" name="mainUse" value="Gaming" checked>
+					<label for="useGaming">Gaming</label>
+				</p>
+				<p class="choice">
+					<input type="radio" id="useSchool" name="mainUse" value="School and office">
+					<label for="useSchool">School and office</label>
+				</p>
+				<p class="choice">
+					<input type="radio" id="useVideo" name="mainUse" value="Video editing">
+					<label for="useVideo">Video editing</label>
+				</p>
+			</fieldset>
+
+			<fieldset>
+				<legend>Parts you already own</legend>
+				<p class="choice">
+					<input type="checkbox" id="ownMonitor" name="owned" value="Monitor">
+					<label for="ownMonitor">Monitor</label>
+				</p>
+				<p class="choice">
+					<input type="checkbox" id="ownKeyboard" name="owned" value="Keyboard and mouse">
+					<label for="ownKeyboard">Keyboard and mouse</label>
+				</p>
+				<p class="choice">
+					<input type="checkbox" id="ownDrive" name="owned" value="Storage drive">
+					<label for="ownDrive">Storage drive</label>
+				</p>
+			</fieldset>
+
+			<p class="field">
+				<label for="message">Parts list or question</label>
+				<textarea id="message" name="message" rows="6" cols="40"></textarea>
+			</p>
+
+			<p class="field">
+				<input type="submit" value="Send">
+				<input type="reset" value="Clear">
+			</p>
+		</form>
+
+	
+	</main>
+
+	<aside>
+		<h2>Before You Send</h2>
+		<ul>
+			<li>Know your total budget</li>
+			<li>Know your monitor resolution</li>
+			<li>List the parts you are keeping</li>
+			<li>Name the games or programs you use most</li>
+		</ul>
+		<a class="button" href="parts.html">Read the parts page first</a>
+	</aside>
+
+	<footer>
+		<p>Written by Ramith Weerasinghe Kulatunga for WEB 110.
+			<a href="mailto:rweerasi@stumail.jccc.edu">Email me</a></p>
+	</footer>
+</body>
+
+</html>

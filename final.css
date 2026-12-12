@@ -1,0 +1,229 @@
+/* Ramith Weerasinghe Kulatunga, December 4, 2026, WEB 110 Final Project: main style sheet */
+
+/* Colors:
+   #36454f charcoal header, footer and headings
+   #1565c0 blue links 
+   #f2f2f2 light gray page bg
+   #d3d3d3 light gray borders
+   #e5e4e2 platinum text on the charcoal header and footer
+   #696969 gray captions and form field borders
+   #ffffff white content boxes
+   #222222 body text */
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 1em;
+	line-height: 1.6;
+	color: #222222;
+	background-color: #f2f2f2;
+}
+
+/* Wrapper id on the body tag: centered liquid layout, two-column grid */
+#wrapper {
+	width: 80%;
+	margin: 1em auto 2em auto;
+	display: grid;
+	grid-template-columns: 68% 29%;
+	gap: 0 3%;
+}
+
+/* Header container: site name and tagline */
+header {
+	grid-column: span 2;
+	padding: 1.5em 2em;
+	color: #ffffff;
+	background-color: #36454f;
+	border-bottom: 6px solid #1565c0;
+}
+
+header h1 {
+	margin: 0;
+	font-size: 2.2em;
+}
+
+/* Class for the line under the site name */
+.tagline {
+	margin: 0;
+	font-size: 1.1em;
+	color: #e5e4e2;
+}
+
+/* Navigation container: horizontal unordered list */
+nav {
+	grid-column: span 2;
+	margin-bottom: 1.5em;
+	background-color: #ffffff;
+	border: 1px solid #d3d3d3;
+}
+
+nav ul {
+	display: flex;
+	flex-wrap: wrap;
+	margin: 0;
+	padding: 0;
+	list-style-type: none;
+}
+
+nav a {
+	display: block;
+	padding: 0.8em 1.5em;
+	font-weight: bold;
+	text-decoration: none;
+}
+
+nav a:link,
+nav a:visited {
+	color: #36454f;
+}
+
+/* Class for the link of the page being viewed */
+nav a.current {
+	border-bottom: 4px solid #1565c0;
+}
+
+/* Main container: left column */
+main {
+	padding: 1em 2em;
+	background-color: #ffffff;
+	border: 1px solid #d3d3d3;
+}
+
+h2 {
+	margin: 0.5em 0;
+	font-size: 1.6em;
+	color: #36454f;
+}
+
+h3 {
+	margin: 1.5em 0 0.3em 0;
+	font-size: 1.2em;
+	color: #1565c0;
+}
+
+p {
+	margin: 0 0 1em 0;
+}
+
+main a:link {
+	color: #1565c0;
+}
+
+main a:visited {
+	color: #5e35b1;
+}
+
+/* Flexible images */
+img {
+	max-width: 100%;
+	height: auto;
+}
+
+figure {
+	margin: 0 0 1.5em 0;
+	text-align: center;
+}
+
+figcaption {
+	font-size: 0.9em;
+	color: #696969;
+}
+
+/* Aside container: right column */
+aside {
+	padding: 1em 1.5em;
+	background-color: #ffffff;
+	border: 1px solid #d3d3d3;
+	border-top: 6px solid #1565c0;
+}
+
+aside h2 {
+	font-size: 1.3em;
+}
+
+aside ul {
+	margin: 0 0 1em 0;
+	padding-left: 1.2em;
+	list-style-type: square;
+}
+
+aside li {
+	margin-bottom: 0.5em;
+}
+
+aside a:link,
+aside a:visited {
+	color: #1565c0;
+}
+
+/* Class for the download and outside links in the aside */
+.button {
+	display: block;
+	margin-bottom: 1em;
+	padding: 0.6em;
+	font-weight: bold;
+	text-align: center;
+	text-decoration: none;
+	border: 2px solid #1565c0;
+	border-radius: 4px;
+}
+
+/* Footer container */
+footer {
+	grid-column: span 2;
+	margin-top: 1.5em;
+	padding: 1em 2em;
+	font-size: 0.9em;
+	text-align: center;
+	color: #e5e4e2;
+	background-color: #36454f;
+}
+
+footer p {
+	margin: 0;
+}
+
+footer a:link,
+footer a:visited {
+	color: #ffffff;
+}
+
+/* Phone widths: one column, stacked navigation */
+@media (max-width: 600px) {
+	#wrapper {
+		width: 94%;
+		grid-template-columns: 100%;
+	}
+
+	header,
+	nav,
+	footer {
+		grid-column: span 1;
+	}
+
+	header {
+		padding: 1em;
+		text-align: center;
+	}
+
+	header h1 {
+		font-size: 1.7em;
+	}
+
+	nav ul {
+		display: block;
+	}
+
+	nav a {
+		text-align: center;
+		border-bottom: 1px solid #d3d3d3;
+	}
+
+	main {
+		padding: 1em;
+		margin-bottom: 1.5em;
+	}
+}

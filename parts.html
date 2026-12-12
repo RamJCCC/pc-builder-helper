@@ -1,0 +1,76 @@
+<!-- Ramith Weerasinghe Kulatunga, December 4, 2026, WEB 110 Final Project: parts page -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Pick Your Parts | PC Building Helper</title>
+	<link rel="stylesheet" href="final.css">
+</head>
+
+<body id="wrapper">
+	<header>
+		<h1>PC Building Helper</h1>
+		<p class="tagline">Pick the parts, build it once, boot it the first time.</p>
+	</header>
+
+	<nav>
+		<ul>
+			<li><a href="index.html">Home</a></li>
+			<li><a href="parts.html" class="current">Pick Your Parts</a></li>
+			<li><a href="build.html">Build Steps</a></li>
+			<li><a href="help.html">Get Help</a></li>
+		</ul>
+	</nav>
+
+	<main>
+		<h2>Pick Your Parts</h2>
+
+		<figure>
+			<img src="images/parts.png"
+				alt="Diagram of a motherboard showing where the processor, memory, M.2 drive and graphics card plug in">
+			<figcaption>Where each part plugs into the motherboard.</figcaption>
+		</figure>
+
+		<h3>Processor and Motherboard</h3>
+		<p>The processor (CPU) and the motherboard are picked together, as the processor has to fit the socket
+			on the board. The motherboard also decides how many memory slots, drive slots and USB ports you get. Boards come in three common sizes (ATX, Micro-ATX and Mini-ITX), and the case has to support the size you choose.</p>
+
+		<h3>Graphics, Memory and Storage</h3>
+		<p>The graphics card (GPU) draws the picture on the screen, and in a gaming build it is usually the
+			most expensive part. Some processors have graphics built in, which is fine for office work and
+			video, so a card can be added later. Memory (RAM) is sold in kits of two sticks, and 16 GB is the
+			practical minimum. Some boards take DDR5 memory only, so older DDR4 sticks do not fit.
+			For storage, an NVMe solid state drive (SSD) plugs straight into an M.2 slot on the motherboard and
+			needs no cables. A 1 TB drive the the operating system and several large games.</p>
+
+		<h3>Power Supply, Case and Cooler</h3>
+		<p>The power supply (PSU) is the one part where cheap is risky, as it feeds every other part. Add up the
+			wattage of the processor and the graphics card, then leave roughly 30% of headroom. A rating of 80
+			Plus Bronze or better means less power is wasted as heat. The case needs to fit the motherboard size,
+			the length of the graphics card and the height of the cooler, and all three numbers are on the spec
+			sheet. Many processors ship without a cooler, so check what is in the box before ordering.
+			<a href="https://pcpartpicker.com/">PCPartPicker</a> checks most of these matches for free, which
+			catches mistakes before you pay.</p>
+	</main>
+
+	<aside>
+		<h2>What Has to Match</h2>
+		<ul>
+			<li>Processor and motherboard socket</li>
+			<li>Memory type (DDR5 or DDR4) and the board</li>
+			<li>Motherboard size and the case</li>
+			<li>Graphics card length and the case</li>
+			<li>Power supply wattage and the parts it feeds</li>
+		</ul>
+		<a class="button" href="https://pcpartpicker.com/">Check a parts list on PCPartPicker</a>
+	</aside>
+
+	<footer>
+		<p>Written by Ramith Weerasinghe Kulatunga for WEB 110.
+			<a href="mailto:rweerasi@stumail.jccc.edu">Email me</a></p>
+	</footer>
+</body>
+
+</html>
